@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Team Introduction Page</title>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;           /* full height of viewport */
+      display: flex;
+      flex-direction: column;      /* stack header, content, footer */
+    }
+    header {
+      background: #2c3e50;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    .team-container {
+      flex: 1;                     /* take up available space */
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      padding: 20px;
+      background: #f4f6f8;
+    }
+    .member {
+      background: white;
+      margin: 15px;
+      padding: 20px;
+      border-radius: 10px;
+      width: 250px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    footer {
+      background: #2c3e50;
+      color: white;
+      text-align: center;
+      padding: 10px 0;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Welcome to Our Team</h1>
+  </header>
+
+  <div class="team-container">
+    <div class="member">
+      <img src="https://www.shutterstock.com/image-photo/passport-photo-man-on-white-260nw-2537386563.jpg" alt="John Doe">
+      <h2>John Doe</h2>
+      <p>Department: Product Development</p>
+    </div>
+</div>
+
+  <footer>
+    <p>© 2025 TeamIntroPage</p>
+  </footer>
+</body>
+</html>
